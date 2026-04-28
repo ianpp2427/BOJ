@@ -1,0 +1,4 @@
+﻿  3197.cpp
+C:\Users\ianpp\Desktop\Data\Baekjoon\VisualStudio2026\3197\3197.cpp(61,11): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\ianpp\Desktop\Data\Baekjoon\VisualStudio2026\3197\3197.cpp(115,11): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  3197.vcxproj -> C:\Users\ianpp\Desktop\Data\Baekjoon\VisualStudio2026\x64\Debug\3197.exe

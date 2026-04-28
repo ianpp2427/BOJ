@@ -1,0 +1,56 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="10026/10026.vcxproj" Id="160e462d-fdb1-4d3e-9500-382f890f6556" />
+  <Project Path="1003/1003.vcxproj" Id="572ac883-3ae5-4468-8417-d1c95974617e" />
+  <Project Path="1012/1012.vcxproj" Id="b883e3dc-9467-478e-aacf-b9e2c064f5ed" />
+  <Project Path="11003/11003.vcxproj" Id="f3eb11aa-9142-4398-ba5a-75eb9e66ef33" />
+  <Project Path="11399/11399.vcxproj" Id="ff9004c3-ad25-4406-bf24-acc029fe27cc" />
+  <Project Path="1149/1149.vcxproj" Id="4922fb26-b307-40b9-be36-9e7dfd50955d" />
+  <Project Path="11659/11659.vcxproj" Id="f4e07c13-0f04-4dcd-970a-bdeb0214180e" />
+  <Project Path="11724/11724.vcxproj" Id="a0791b49-c5e5-44ce-83e0-8a9edb1962c1" />
+  <Project Path="11726/11726.vcxproj" Id="9197a22e-b37e-4825-a157-709df9681a24" />
+  <Project Path="11727/11727.vcxproj" Id="bc04b43b-aa8d-41af-a62d-5f63ee8a270c" />
+  <Project Path="11967/11967.vcxproj" Id="2fbf6fd4-9756-4497-8f68-99491e1b4ad5" />
+  <Project Path="1325/1325.vcxproj" Id="73c7651f-279e-4488-9b2b-a7f7df4a8991" />
+  <Project Path="13549/13549.vcxproj" Id="cb27aa1b-2819-49e4-9a52-813618760077" />
+  <Project Path="13913/13913.vcxproj" Id="f514cd51-0800-454a-8c5e-6c40887865ad" />
+  <Project Path="14442/14442.vcxproj" Id="f0619c59-44d4-4a81-b713-0059dd4a5eef" />
+  <Project Path="14501/14501.vcxproj" Id="eea3e676-1e62-4f13-876c-121acd53de2b" />
+  <Project Path="1463/1463.vcxproj" Id="d78d23e0-4298-407a-b65f-0a0c9c8c193a" />
+  <Project Path="14940/14940.vcxproj" Id="f583756c-4d37-43af-a5fd-3c3241127934" />
+  <Project Path="1600/1600.vcxproj" Id="dc23d419-6b15-4f10-8b7b-9501ff696ab6" />
+  <Project Path="16920/16920.vcxproj" Id="89f2dd47-d093-40a9-9203-cb5252eaf8ee" />
+  <Project Path="16933/16933.vcxproj" Id="a8bd9195-2be7-4e27-a8c5-cc7b873ca5ac" />
+  <Project Path="1697/1697.vcxproj" Id="c38c4dc9-3e6e-4826-822b-d0f3d621b553" />
+  <Project Path="17071/17071.vcxproj" Id="4f0fccff-068f-4e6e-8b9f-0bd52647022d" />
+  <Project Path="17404/17404.vcxproj" Id="775e7b66-daa1-4ed3-acce-71d7f9c20eea" />
+  <Project Path="2146/2146.vcxproj" Id="b5397224-524a-4db4-a78b-b63c6ab01464" />
+  <Project Path="21736/21736.vcxproj" Id="8798daad-6395-45eb-949e-10f142a54d34" />
+  <Project Path="2193/2193.vcxproj" Id="c00b81a3-c9d5-42a4-b695-9f51a4345859" />
+  <Project Path="2206/2206.vcxproj" Id="1c5d4be0-a932-44a8-b721-ae0e32909a50" />
+  <Project Path="2393/2393.vcxproj" Id="186e2521-1497-467e-9b40-8edfc1e22749" />
+  <Project Path="2468/2468.vcxproj" Id="edf6608d-007f-4279-aea7-ca6f1b20cb39" />
+  <Project Path="2573/2573.vcxproj" Id="f986a51d-bed3-488d-8c4d-c9d68489f80d" />
+  <Project Path="2579/2579.vcxproj" Id="e057ebec-6987-49dd-9144-d309c5db36c5" />
+  <Project Path="2583/2583.vcxproj" Id="533a9837-2248-4ec0-841a-5c4c0e31e232" />
+  <Project Path="2606/2606.vcxproj" Id="b8604ed3-31d4-48bb-aab8-7bef55c53fcb" />
+  <Project Path="2667/2667.vcxproj" Id="801dd04f-d95a-4e53-9861-ef141d96fadb" />
+  <Project Path="3197/3197.vcxproj" Id="6aeae7ea-6499-46c3-8dbf-01d69658253e" />
+  <Project Path="3273/3273.vcxproj" Id="6d206cf4-2948-4a2f-bec5-8135d15d70f7" />
+  <Project Path="4179/4179.vcxproj" Id="1e164f73-8d4b-477c-a42d-f67750a1c727" />
+  <Project Path="5014/5014.vcxproj" Id="83190f84-8b49-4ec9-a740-a6bfe7ba2168" />
+  <Project Path="5427/5427.vcxproj" Id="6caef47c-fa9a-42ac-9829-a578b6d35b75" />
+  <Project Path="5525/5525.vcxproj" Id="e318f268-7d77-448c-9945-b5a31cafe483" />
+  <Project Path="6593/6593.vcxproj" Id="76be18c7-14e8-43b4-8a11-4b8cba7a8a72" />
+  <Project Path="7562/7562.vcxproj" Id="17b28167-8d30-46a9-8b0e-44951187dc3c" />
+  <Project Path="7569/7569.vcxproj" Id="eedb58cb-50ad-4dfa-b06d-c4b139471d56" />
+  <Project Path="9095/9095.vcxproj" Id="5033da16-3b12-4784-9cf3-f67793113410" />
+  <Project Path="9328/9328.vcxproj" Id="95786706-9685-4144-b4c6-a94be7f33f3a" />
+  <Project Path="9461/9461.vcxproj" Id="6f9f6841-ea10-44de-b61f-9a25f57fe544" />
+  <Project Path="9466/9466.vcxproj" Id="d0a2d032-dc5a-4d76-95be-a95061034b82" />
+  <Project Path="DFS/DFS.vcxproj" Id="01394aef-8967-4416-aa59-ad558e986938" />
+  <Project Path="practice/practice.vcxproj" Id="64970746-7a53-4d23-b417-e1fa327d4aad" />
+</Solution>
